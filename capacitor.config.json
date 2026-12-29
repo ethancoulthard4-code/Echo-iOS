@@ -1,0 +1,12 @@
+{
+    "appId": "uk.echochat.client",
+    "appName": "Echo",
+    "webDir": "www",
+    "server": {
+        "url": "https://echochatuk.pages.dev",
+        "cleartext": false
+    },
+    "ios": {
+        "contentInset": "never"
+    }
+}

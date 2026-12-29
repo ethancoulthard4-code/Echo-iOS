@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Echo</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b0f14;color:#e8f6f3;font-family:-apple-system,system-ui,sans-serif}
+  main{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center;padding:24px;box-sizing:border-box}
+  h1{font-size:28px;margin:0}
+  p{color:#9fb3ad;margin:0;max-width:320px;line-height:1.45}
+  a{color:#5eead4}
+</style>
+</head>
+<body>
+<main>
+  <h1>Echo</h1>
+  <p>Loading Echo… If this screen stays, check your internet connection and reopen the app.</p>
+  <p><a href="https://echochatuk.pages.dev">Open Echo in your browser</a></p>
+</main>
+<script>
+  // The native shell normally loads https://echochatuk.pages.dev directly
+  // via server.url in capacitor.config.json. This bundled page is only a
+  // fallback if the remote load fails.
+  setTimeout(function(){ window.location.href = 'https://echochatuk.pages.dev'; }, 4000);
+</script>
+</body>
+</html>
